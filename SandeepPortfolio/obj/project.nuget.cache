@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "l/jbMO5usLw=",
+  "success": true,
+  "projectFilePath": "E:\\portfolio\\SandeepPortfolio\\SandeepPortfolio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pandu\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.12\\microsoft.aspnetcore.app.internal.assets.10.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}
