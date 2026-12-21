@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sandeep-portfolio
+    runtime: docker
+    rootDir: SandeepPortfolio
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /
